@@ -1,1 +1,0 @@
-xsim {hard} -autoloadwcfg -runall

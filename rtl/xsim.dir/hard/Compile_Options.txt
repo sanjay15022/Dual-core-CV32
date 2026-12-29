@@ -1,1 +1,0 @@
-"tb_hard" -timescale "1ns/1ps" -debug "typical" -s "hard" 
