@@ -50,8 +50,8 @@ module pheri_decoder(
 
 // so states r idel, wait for resp from CO_PRO,UART,TIMER, SO 4 STATES
 
-localparam [1:0] IDEL = 2'b00,
-                 RESP = 2'b01;
+localparam  IDEL = 1'b0,
+            RESP = 1'b1;
 
 reg [1:0] current_state,nxt_state;
 
